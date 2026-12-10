@@ -1,0 +1,15 @@
+# Normalize line endings so Windows and Mac teammates don't produce noisy diffs
+* text=auto
+*.R    text eol=lf
+*.r    text eol=lf
+*.qmd  text eol=lf
+*.Rmd  text eol=lf
+*.md   text eol=lf
+*.lock text eol=lf
+
+# Binary files
+*.pptx    binary
+*.xlsx    binary
+*.png     binary
+*.pdf     binary
+*.parquet binary

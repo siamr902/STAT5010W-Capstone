@@ -1,0 +1,68 @@
+# ---------------------------------------------------------------
+# CLIENT DATA: don't commit
+# ---------------------------------------------------------------
+*.parquet
+*.feather
+*.arrow
+*.rds
+*.RDS
+*.rda
+*.RData
+*.fst
+*.sqlite
+*.duckdb
+
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+# data/sample/ IS tracked: synthetic, made-up data only.
+
+# CSV/Excel exports anywhere except docs/reference and data/sample
+*.csv
+*.xlsx
+!docs/reference/*.xlsx
+!data/sample/*.csv
+
+# ---------------------------------------------------------------
+# R / RStudio
+# ---------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.Renviron
+*.Rcheck/
+Rplots.pdf
+
+# renv: the lockfile is tracked, the installed library is not
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Quarto / R Markdown render output
+*_files/
+*_cache/
+.quarto/
+notebooks/**/*.html
+notebooks/**/*.pdf
+
+# ---------------------------------------------------------------
+# AI tools: personal settings stay local
+# ---------------------------------------------------------------
+.claude/settings.local.json
+.codex/
+
+# ---------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/

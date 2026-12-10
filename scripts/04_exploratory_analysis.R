@@ -1,18 +1,4 @@
-# 04_exploratory_analysis.R: Phase 4: EDA figures for the report.
-#
-# Purpose:
-#   Descriptive figures of the cleaned data. All aggregates; no row-level data.
-#
-# Inputs:   data/interim/accounts_clean.parquet, data/interim/payments_clean.parquet
-#           (run scripts/01_data_audit.R first)
-# Outputs:  reports/figures/fig*.png
-#
-# The "paid" flag here is PRELIMINARY (any paid_sequium or paid_client row,
-# not netted for reversals). The real outcome is built in Phase 3 once the
-# sign rule and event definition are decided (docs/decisions.md).
-#
-# Adapted from notebooks/Will/01_eda_figures.R. That notebook writes to the
-# same filenames, so treat this script as the source of the report figures.
+# 04_exploratory_analysis.R: EDA figures for the report.
 
 suppressPackageStartupMessages({
   library(dplyr)

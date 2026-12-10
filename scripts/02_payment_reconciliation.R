@@ -1,23 +1,4 @@
-# 02_payment_reconciliation.R: Phase 2: sign the payments and verify the balance chain.
-#
-# Purpose:
-#   payment_amount is always positive; its sign depends on pay_type. Check the
-#   hypothesized sign rule (docs/data_dictionary.md) against the balance chain:
-#     previous balance (or account_balance for the first row)
-#     + sign x payment_amount  ==  account_balance_after_payment
-#
-# Inputs:   data/interim/accounts_clean.parquet, data/interim/payments_clean.parquet
-#           (run scripts/01_data_audit.R first)
-# Outputs:  printed results only (counts). No data is written yet.
-#
-# Status:
-#   Part 1 (below) is a PRELIMINARY check on rows whose order within the
-#   account is unambiguous. Still to do (Phase 2, next semester):
-#     - order same-day transactions (about 44% of rows can't be scored yet
-#       because they, or the row before them, share a date on the same account)
-#     - investigate the ~1% of rows that match neither sign
-#     - explain the negative balance_after_payment rows
-#     - write data/interim/payments_signed.parquet and adopt the rule
+# 02_payment_reconciliation.R: sign the payments and verify the balance chain.
 
 suppressPackageStartupMessages(library(dplyr))
 source(here::here("R", "load_data.R"))

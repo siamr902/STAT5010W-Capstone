@@ -1,19 +1,8 @@
 # 01_data_audit.R: Phase 1: understand both tables, then write typed copies.
 #
-# Purpose:
-#   Describe the raw data as it actually is (not as the dictionary says),
-#   fix storage types with R/clean_data.R, and save cleaned copies.
-#   Nothing is dropped or corrected: problems are counted and printed here,
-#   and logged in docs/data_quality_log.md.
-#
-# Inputs:   data/raw/UGA-CapstoneAccounts.parquet, data/raw/UGA-CapstonePayments.parquet
-# Outputs:  data/interim/accounts_clean.parquet  (same rows, fixed types)
-#           data/interim/payments_clean.parquet  (same rows, fixed types,
-#                                                 + is_duplicate_copy flag)
-#           Printed audit results (counts only; no row-level data)
+# Purpose: describe the raw data as it is
 #
 # Adapted from notebooks/Will/01_audit.R.
-# Run from a fresh session: source("scripts/01_data_audit.R")
 
 suppressPackageStartupMessages(library(dplyr))
 source(here::here("R", "load_data.R"))
